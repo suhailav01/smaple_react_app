@@ -1,0 +1,27 @@
+.nav-link.active {
+  color: blue;
+  font-weight: bold;
+  border-bottom: 2px solid rgb(13, 233, 43);
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.search-form input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.search-form button {
+  padding: 8px 14px;
+  background-color: #222;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
