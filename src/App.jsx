@@ -8,7 +8,7 @@ import About from './About/About'
 import ContactUs from './ContactUs/ContactUs'
 import ProductsDetails from './ProductsDetails/ProductsDetails'
 import Students from './Students/Students'
-import ReduxProducts from './reduxProducts/ReduxProducts'
+import ReduxProducts from './ReduxProducts/ReduxProducts'
 // import Banner from './Banner/Banner'
 
 function App() {
